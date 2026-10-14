@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pdf-compressor.sikdersmail.workers.dev/sitemap.xml
+Sitemap: https://pdfshrink.mooo.com/sitemap.xml
