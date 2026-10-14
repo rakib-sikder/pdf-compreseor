@@ -1,0 +1,11 @@
+{
+  // Static deployment on Cloudflare Workers: everything in `site/` is served as
+  // assets, there is no Worker script. The compressor itself runs in the visitor's
+  // browser (Ghostscript WASM, fetched from jsDelivr), so nothing here is dynamic.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pdf-compressor",
+  "compatibility_date": "2025-05-05",
+  "assets": {
+    "directory": "./site"
+  }
+}
