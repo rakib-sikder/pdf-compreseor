@@ -24,6 +24,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # The ad unit URLs live in a repo secret, not the (public) repo. Unset, the
+      # committed `window.ADS = null` stays and the page is ad-free.
+      - name: Write ad config
+        env:
+          ADS_CONFIG: ${{ secrets.ADS_CONFIG }}
+        run: |
+          if [ -n "$ADS_CONFIG" ]; then
+            printf 'window.ADS = %s;\n' "$ADS_CONFIG" > site/ads-config.js
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
