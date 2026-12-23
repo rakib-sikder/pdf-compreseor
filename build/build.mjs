@@ -119,7 +119,8 @@ function footer(scripts = '') {
       <div class="fcol"><p class="fh">${label}</p><ul>${tools.filter((t) => t.cat === c).map((t) => `<li><a href="${url(t.slug)}">${t.name}</a></li>`).join('')}</ul></div>`).join('')}
       <div class="fcol"><p class="fh">PDF Shrink</p><ul>
         <li><a href="/about/">About</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li>
-        <li><a href="/terms/">Terms of Use</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+        <li><a href="/terms/">Terms of Use</a></li><li><a href="/contact/">Contact</a></li>
+        <li><a href="https://imgto.online/">Image tools (ImgTo)</a></li><li><a href="https://imgto.online/remove-background">Remove image background</a></li></ul></div>
     </div>
     <p class="fnote">© ${YEAR} ${NAME}. PDF processing powered by open-source software: Ghostscript, pdf-lib, pdf.js, Tesseract and JSZip.</p>
   </div>
