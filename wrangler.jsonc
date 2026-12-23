@@ -6,6 +6,8 @@
   "name": "pdf-compressor",
   "compatibility_date": "2025-05-05",
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    // Serve site/404.html (with a 404 status) for unknown paths, like GitHub Pages.
+    "not_found_handling": "404-page"
   }
 }
