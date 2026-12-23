@@ -170,7 +170,7 @@ textarea { font-family: var(--mono); font-size: 13px; line-height: 1.5; resize: 
 /* workspace: page grid, previews */
 .workspace { margin-top: 16px; }
 .ws-status { font-size: 14px; color: var(--muted); margin-bottom: 10px; }
-.pgrid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; max-height: 560px; overflow: auto; padding: 2px; }
+.pgrid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; max-height: min(75vh, 760px); overflow: auto; padding: 2px; }
 .pg-card { position: relative; background: var(--surface2); border: 1px solid var(--border2); border-radius: 10px; padding: 8px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .pg-card[draggable="true"] { cursor: grab; border-top: 3px solid var(--file, var(--border2)); }
 .pg-card.dragging { opacity: .4; }
