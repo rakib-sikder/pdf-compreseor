@@ -96,8 +96,8 @@
     document.body.appendChild(sp);
   }
 
-  // Skyscrapers in the side gutters, only where the centred column leaves room.
-  if (A.skyscraper && window.matchMedia('(min-width: 1100px)').matches) {
+  // Skyscrapers in the side gutters, only where the centred 820px column leaves room.
+  if (A.skyscraper && window.matchMedia('(min-width: 1200px)').matches) {
     ['left', 'right'].forEach(function (side) {
       var rail = document.createElement('aside');
       rail.className = 'ad-rail ' + side;
