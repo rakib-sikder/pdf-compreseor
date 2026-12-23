@@ -23,7 +23,8 @@ const bySlug = Object.fromEntries(tools.map((t) => [t.slug, t]));
 const url = (slug) => (slug ? `/${slug}/` : '/');
 const abs = (slug) => SITE + url(slug);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const ver = (file) => createHash('sha1').update(readFileSync(join(ROOT, file))).digest('hex').slice(0, 8);
+// Cache-busting hash; line endings are normalised so CRLF checkouts hash the same.
+const ver = (file) => createHash('sha1').update(readFileSync(join(ROOT, file), 'utf8').replace(/\r\n/g, '\n')).digest('hex').slice(0, 8);
 const ogImage = (slug) => `${SITE}/assets/og/${slug || 'home'}.png`;
 
 const HOWTO = {
